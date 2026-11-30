@@ -1,0 +1,21 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Unit tests
+        run: python -B -m unittest discover -s tests -v
+      - name: Repository validation
+        run: python skills/ui-wise-desloper/scripts/validate.py
+      - name: Scanner smoke test
+        run: python skills/ui-wise-desloper/scripts/audit.py evals/fixtures --format text

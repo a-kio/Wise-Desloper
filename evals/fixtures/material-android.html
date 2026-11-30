@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Trail Log</title>
+<style>
+/* Approximates Material 3 roles for source-level review only. */
+:root { --primary: #6750a4; --on-primary: #fff; --surface: #fffbfe; --on-surface: #1d1b20; --outline: #79747e; }
+body { font-family: Roboto, system-ui, sans-serif; background: var(--surface); color: var(--on-surface); }
+.top-app-bar { padding: 16px; display: flex; gap: 16px; align-items: center; }
+.fab { background: var(--primary); color: var(--on-primary); border-radius: 16px; padding: 16px 20px; border: 0; }
+.card { border: 1px solid var(--outline); border-radius: 12px; padding: 16px; }
+.supporting { color: #5f5c63; }
+button:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+</style></head>
+<body>
+<header class="top-app-bar"><h1>Trail Log</h1><button aria-label="Navigate up">Up</button></header>
+<main><div class="card"><h2>Morning run</h2><p class="supporting">5.2 km · 31 min</p></div>
+<button class="fab" aria-label="Add a new activity">Add activity</button></main>
+</body></html>

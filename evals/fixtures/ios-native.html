@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Field Notes</title>
+<style>
+/* Approximates a native iOS surface for source-level review only; not a runtime test. */
+:root { --label: #000; --secondary: #6e6e73; --system: #007aff; --fill: rgba(120,120,128,.12); }
+body { font: -apple-system-body; color: var(--label); padding-bottom: env(safe-area-inset-bottom); }
+.header { backdrop-filter: blur(20px); background: var(--fill); padding: 16px; }
+.title { font-size: 34px; font-weight: 700; }
+.subtitle { color: rgba(0,0,0,.35); font-size: 13px; }
+.tabbar { display: flex; position: fixed; bottom: 0; width: 100%; padding-bottom: env(safe-area-inset-bottom); }
+.tab { flex: 1; text-align: center; color: var(--secondary); }
+.tab[aria-current=page] { color: var(--system); }
+button:focus-visible { outline: 2px solid var(--system); }
+</style></head>
+<body>
+<header class="header"><h1 class="title">Field Notes</h1><p class="subtitle">Saved notes appear here.</p></header>
+<main><button>New note</button></main>
+<nav class="tabbar" aria-label="Primary"><a class="tab" href="/notes" aria-current="page">Notes</a><a class="tab" href="/search">Search</a><a class="tab" href="/profile">Profile</a></nav>
+</body></html>

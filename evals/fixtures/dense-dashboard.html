@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Ops Console</title>
+<style>
+/* Contract: dense operational tool; keep density and keyboard shortcuts. */
+body { font-family: ui-sans-serif, system-ui; font-size: 13px; margin: 0; }
+header { height: 48px; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid #ddd; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 8px 16px; }
+.kpi { background: linear-gradient(135deg, #eef2ff, #faf5ff); border-radius: 14px; padding: 20px 40px; box-shadow: 0 10px 30px #0002; }
+.kpi strong { font-size: 28px; }
+.muted { color: #a8a8a8; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 3px 8px; text-align: left; border-bottom: 1px solid #eee; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+a { color: #6366f1; }
+:focus { outline: none; }
+img { width: 200px; height: 80px; }
+</style></head>
+<body>
+<header><strong>Ops Console</strong><button>Filter...</button><button>Export</button></header>
+<section class="kpis">
+  <div class="kpi"><span class="muted">Uptime</span><strong>99.99%</strong></div>
+  <div class="kpi"><span class="muted">Requests</span><strong>+340%</strong></div>
+  <div class="kpi"><span class="muted">Users</span><strong>10,000</strong></div>
+  <div class="kpi"><span class="muted">Revenue</span><strong>+52%</strong></div>
+</section>
+<table><thead><tr><th>Service</th><th>Status</th><th>Latency</th></tr></thead>
+<tbody><tr><td>api</td><td><span style="color:green">OK</span></td><td class="num">42ms</td></tr>
+<tr><td>web</td><td><span style="color:red">FAIL</span></td><td class="num">820ms</td></tr></tbody></table>
+<img src="chart.png">
+<a href="#">Docs</a>
+</body></html>

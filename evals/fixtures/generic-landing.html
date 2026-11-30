@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Acme</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter&family=Space+Grotesk&display=swap');
+body { font-family: Inter, sans-serif; text-align: center; background: #0b1020; color: #e8e8f0; }
+.hero { padding: 160px 24px; background: linear-gradient(135deg, #6366f1, #a855f7); }
+.eyebrow { text-transform: uppercase; letter-spacing: .18em; font-size: 12px; }
+h1 { font-family: 'Space Grotesk'; font-size: 76px; }
+.sub { color: #9aa0a6; font-size: 14px; }
+.cta { border-radius: 999px; background: linear-gradient(90deg, #8b5cf6, #06b6d4); }
+.cta2 { border-radius: 999px; background: linear-gradient(90deg, #8b5cf6, #06b6d4); }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 80px; }
+.card { border: 1px solid #ffffff22; border-radius: 24px; padding: 40px; box-shadow: 0 20px 60px #0008, 0 10px 30px #0006, 0 4px 12px #0004, inset 0 1px 0 #fff2; }
+.icon { background: #ffffff14; border-radius: 16px; padding: 14px; }
+button:focus { outline: none; }
+.pulse { animation: float 3s infinite; }
+@keyframes float { to { transform: translateY(8px); } }
+</style></head>
+<body>
+<section class="hero">
+  <span class="eyebrow">Welcome to the future</span>
+  <h1>Unlock seamless productivity</h1>
+  <p class="sub">The revolutionary way to elevate every workflow. Trusted by 10,000 teams.</p>
+  <button class="cta">Get started →</button><button class="cta2">Learn more →</button>
+</section>
+<section class="grid">
+  <div class="card"><span class="icon">✨</span><h3>Supercharge</h3><p>Lorem ipsum dolor sit amet.</p></div>
+  <div class="card"><span class="icon">🚀</span><h3>Elevate</h3><p>Lorem ipsum dolor sit amet.</p></div>
+  <div class="card"><span class="icon">⚡</span><h3>Effortless</h3><p>Lorem ipsum dolor sit amet.</p></div>
+</section>
+</body></html>

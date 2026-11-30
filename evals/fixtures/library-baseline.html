@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Settings</title>
+<style>
+/* Well-formed, intentionally conventional component-library output. No redesign needed. */
+:root { --fg: #18181b; --muted: #52525b; --border: #a1a1aa; --primary: #18181b; --focus: #2563eb; }
+body { font-family: system-ui, sans-serif; color: var(--fg); }
+label { display: block; font-size: 14px; margin-bottom: 4px; }
+input { border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; min-height: 40px; }
+.btn { background: var(--primary); color: white; border-radius: 6px; padding: 8px 14px; }
+.btn.secondary { background: white; color: var(--fg); border: 1px solid var(--border); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.error { color: #b91c1c; }
+[hidden] { display: none; }
+</style></head>
+<body>
+<main><h1>Account settings</h1>
+<form>
+  <label for="name">Display name</label>
+  <input id="name" name="name" value="Ada Lovelace">
+  <p class="error" id="err" hidden>Display name cannot be empty.</p>
+  <button class="btn" type="submit">Save</button>
+  <button class="btn secondary" type="reset">Cancel</button>
+</form>
+</main>
+</body></html>

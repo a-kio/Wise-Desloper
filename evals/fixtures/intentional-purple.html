@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Northstar Analytics</title>
+<style>
+/* Contract: brand purple and Inter are locked. Semantic roles are measured for AA. */
+:root { --brand: #6d28d9; --brand-strong: #4c1d95; --text: #1f1b2e; --muted: #554d68; --surface: #ffffff; --focus: #1d4ed8; }
+body { font-family: Inter, system-ui, sans-serif; color: var(--text); background: var(--surface); }
+header { background: linear-gradient(120deg, var(--brand), var(--brand-strong)); color: #fff; padding: 32px; }
+h1 { font-size: 32px; line-height: 1.25; }
+p { font-size: 16px; line-height: 1.5; }
+.meta { color: var(--muted); }
+.btn { background: var(--brand); color: #fff; border-radius: 8px; padding: 10px 16px; }
+.btn:hover { background: var(--brand-strong); }
+.btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.btn:disabled { opacity: .55; }
+table { border-collapse: collapse; }
+th, td { padding: 10px 12px; text-align: left; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; } }
+</style></head>
+<body>
+<header><h1>Northstar Analytics</h1><p>Pipeline health for the last 30 days.</p></header>
+<main>
+  <button class="btn" aria-label="Refresh pipeline data">Refresh</button>
+  <table><caption class="meta">Pipeline events</caption>
+    <thead><tr><th>Source</th><th>Events</th></tr></thead>
+    <tbody><tr><td>Invoices</td><td class="num">1,204</td></tr></tbody>
+  </table>
+</main>
+</body></html>

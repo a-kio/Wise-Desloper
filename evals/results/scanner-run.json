@@ -1,0 +1,403 @@
+{
+  "tool": "ui-wise-desloper-source-triage",
+  "version": "1.0.0",
+  "scope": "C:\\Users\\sadyk\\Downloads\\wise-desloper\\evals\\fixtures",
+  "generated_by": "heuristic_regex_scan",
+  "classification_policy": {
+    "candidate": true,
+    "confirmed": false,
+    "review_required": true
+  },
+  "rules_scanned": {
+    "gradient-declaration": {
+      "catalog_ids": [
+        "WD-C001",
+        "WD-C005",
+        "WD-C007"
+      ],
+      "kind": "line"
+    },
+    "backdrop-blur": {
+      "catalog_ids": [
+        "WD-C012",
+        "WD-C013"
+      ],
+      "kind": "line"
+    },
+    "infinite-animation": {
+      "catalog_ids": [
+        "WD-A004",
+        "WD-A011"
+      ],
+      "kind": "line"
+    },
+    "placeholder-link": {
+      "catalog_ids": [
+        "WD-B012"
+      ],
+      "kind": "line"
+    },
+    "placeholder-content": {
+      "catalog_ids": [
+        "WD-Z015"
+      ],
+      "kind": "line"
+    },
+    "focus-reset": {
+      "catalog_ids": [
+        "WD-X002"
+      ],
+      "kind": "line"
+    },
+    "decorative-glyph-import": {
+      "catalog_ids": [
+        "WD-I001",
+        "WD-I003"
+      ],
+      "kind": "line"
+    },
+    "marketing-copy": {
+      "catalog_ids": [
+        "WD-W001",
+        "WD-W007"
+      ],
+      "kind": "line"
+    },
+    "tiny-font-size": {
+      "catalog_ids": [
+        "WD-T011",
+        "WD-T016"
+      ],
+      "kind": "line"
+    },
+    "missing-img-alt": {
+      "catalog_ids": [
+        "WD-X009"
+      ],
+      "kind": "line"
+    },
+    "inline-style": {
+      "catalog_ids": [
+        "WD-Z003"
+      ],
+      "kind": "line"
+    },
+    "repeated-shadows": {
+      "catalog_ids": [
+        "WD-C015",
+        "WD-C016"
+      ],
+      "kind": "file"
+    },
+    "inconsistent-radius": {
+      "catalog_ids": [
+        "WD-Z001",
+        "WD-S002"
+      ],
+      "kind": "file"
+    },
+    "reduced-motion-missing": {
+      "catalog_ids": [
+        "WD-A011"
+      ],
+      "kind": "file"
+    },
+    "placeholder-only-input": {
+      "catalog_ids": [
+        "WD-F002",
+        "WD-W014"
+      ],
+      "kind": "file"
+    }
+  },
+  "files_scanned": 8,
+  "skipped": {
+    "unreadable": 0,
+    "large": 0,
+    "binary": 0,
+    "excluded": 0
+  },
+  "findings": [
+    {
+      "file": "dense-dashboard.html",
+      "rule": "gradient-declaration",
+      "catalog_ids": [
+        "WD-C001",
+        "WD-C005",
+        "WD-C007"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Inspect whether the gradient has a requested or semantic role.",
+      "line": 9,
+      "evidence": "linear-gradient("
+    },
+    {
+      "file": "dense-dashboard.html",
+      "rule": "focus-reset",
+      "catalog_ids": [
+        "WD-X002"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Check for an equivalent visible focus indicator.",
+      "line": 16,
+      "evidence": "outline: none;"
+    },
+    {
+      "file": "dense-dashboard.html",
+      "rule": "inline-style",
+      "catalog_ids": [
+        "WD-Z003"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Dynamic values can be legitimate; repeated static styles are not.",
+      "line": 28,
+      "evidence": "style=\""
+    },
+    {
+      "file": "dense-dashboard.html",
+      "rule": "inline-style",
+      "catalog_ids": [
+        "WD-Z003"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Dynamic values can be legitimate; repeated static styles are not.",
+      "line": 29,
+      "evidence": "style=\""
+    },
+    {
+      "file": "dense-dashboard.html",
+      "rule": "missing-img-alt",
+      "catalog_ids": [
+        "WD-X009"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Decorative images may use alt=''; confirm meaning in context.",
+      "line": 30,
+      "evidence": "<img"
+    },
+    {
+      "file": "dense-dashboard.html",
+      "rule": "placeholder-link",
+      "catalog_ids": [
+        "WD-B012"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Verify the target; may be an intentional in-page anchor.",
+      "line": 31,
+      "evidence": "href=\"#\""
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "gradient-declaration",
+      "catalog_ids": [
+        "WD-C001",
+        "WD-C005",
+        "WD-C007"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Inspect whether the gradient has a requested or semantic role.",
+      "line": 7,
+      "evidence": "linear-gradient("
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "gradient-declaration",
+      "catalog_ids": [
+        "WD-C001",
+        "WD-C005",
+        "WD-C007"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Inspect whether the gradient has a requested or semantic role.",
+      "line": 11,
+      "evidence": "linear-gradient("
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "gradient-declaration",
+      "catalog_ids": [
+        "WD-C001",
+        "WD-C005",
+        "WD-C007"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Inspect whether the gradient has a requested or semantic role.",
+      "line": 12,
+      "evidence": "linear-gradient("
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "focus-reset",
+      "catalog_ids": [
+        "WD-X002"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Check for an equivalent visible focus indicator.",
+      "line": 16,
+      "evidence": "outline: none;"
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "infinite-animation",
+      "catalog_ids": [
+        "WD-A004",
+        "WD-A011"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Inspect purpose, reduced-motion handling and battery cost.",
+      "line": 17,
+      "evidence": "animation: float 3s infinite"
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "marketing-copy",
+      "catalog_ids": [
+        "WD-W001",
+        "WD-W007"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Contextual signal only; brand voice and quoted copy are valid.",
+      "line": 23,
+      "evidence": "Unlock"
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "marketing-copy",
+      "catalog_ids": [
+        "WD-W001",
+        "WD-W007"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Contextual signal only; brand voice and quoted copy are valid.",
+      "line": 24,
+      "evidence": "revolutionary"
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "placeholder-content",
+      "catalog_ids": [
+        "WD-Z015"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Verify this is not shipped as real content.",
+      "line": 28,
+      "evidence": "Lorem ipsum"
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "marketing-copy",
+      "catalog_ids": [
+        "WD-W001",
+        "WD-W007"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Contextual signal only; brand voice and quoted copy are valid.",
+      "line": 28,
+      "evidence": "Supercharge"
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "placeholder-content",
+      "catalog_ids": [
+        "WD-Z015"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Verify this is not shipped as real content.",
+      "line": 29,
+      "evidence": "Lorem ipsum"
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "marketing-copy",
+      "catalog_ids": [
+        "WD-W001",
+        "WD-W007"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Contextual signal only; brand voice and quoted copy are valid.",
+      "line": 29,
+      "evidence": "Elevate"
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "placeholder-content",
+      "catalog_ids": [
+        "WD-Z015"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Verify this is not shipped as real content.",
+      "line": 30,
+      "evidence": "Lorem ipsum"
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "marketing-copy",
+      "catalog_ids": [
+        "WD-W001",
+        "WD-W007"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Contextual signal only; brand voice and quoted copy are valid.",
+      "line": 30,
+      "evidence": "Effortless"
+    },
+    {
+      "file": "generic-landing.html",
+      "rule": "reduced-motion-missing",
+      "catalog_ids": [
+        "WD-A011"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Animation syntax found with no reduced-motion reference."
+    },
+    {
+      "file": "intentional-purple.html",
+      "rule": "gradient-declaration",
+      "catalog_ids": [
+        "WD-C001",
+        "WD-C005",
+        "WD-C007"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Inspect whether the gradient has a requested or semantic role.",
+      "line": 8,
+      "evidence": "linear-gradient("
+    },
+    {
+      "file": "ios-native.html",
+      "rule": "backdrop-blur",
+      "catalog_ids": [
+        "WD-C012",
+        "WD-C013"
+      ],
+      "classification": "candidate",
+      "review_state": "unreviewed",
+      "note": "Inspect layering purpose and text contrast on real backdrops.",
+      "line": 8,
+      "evidence": "backdrop-filter:"
+    }
+  ],
+  "truncated": false,
+  "limitations": "Heuristic source scan only. No rendered UI, user intent, computed styles, assistive-technology check, framework awareness beyond common syntax, or AI-authorship inference. Comments, fixtures, generated files and intentional styles can match. Findings are unreviewed candidates, not defects or scores."
+}
