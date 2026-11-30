@@ -16,6 +16,7 @@
 - Recorded research methodology, an evidence register with URLs, dates and evidence grades,
   comparative analysis of related systems and honest evaluation status.
 - Added installation documentation for verified agents and lightweight CI validation.
+- Added a top-level quick-start section with copy-paste prompts and one-command install snippets.
 
 ## 0.1.0 — starter baseline
 

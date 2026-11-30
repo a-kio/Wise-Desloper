@@ -6,6 +6,42 @@ inconsistent visual systems and weak interaction design.
 
 The installable skill is `skills/ui-wise-desloper/`. This repository is its development home.
 
+## Quick start
+
+Install into the shared `.agents/skills/` directory (Windows PowerShell):
+
+```powershell
+$src = "$env:TEMP\wise-desloper"
+if (Test-Path $src) { Remove-Item -Recurse -Force $src }
+git clone --depth 1 https://github.com/a-kio/Wise-Desloper.git $src
+$dst = "$env:USERPROFILE\.agents\skills\ui-wise-desloper"
+New-Item -ItemType Directory -Force (Split-Path $dst) | Out-Null
+if (Test-Path $dst) { Remove-Item -Recurse -Force $dst }
+Copy-Item -Recurse "$src\skills\ui-wise-desloper" $dst
+```
+
+macOS / Linux:
+
+```bash
+git clone --depth 1 https://github.com/a-kio/Wise-Desloper.git /tmp/wise-desloper
+mkdir -p ~/.agents/skills
+rm -rf ~/.agents/skills/ui-wise-desloper
+cp -R /tmp/wise-desloper/skills/ui-wise-desloper ~/.agents/skills/
+```
+
+Then send this prompt to your agent:
+
+> Use the ui-wise-desloper skill to audit this interface without editing anything. Separate
+> demonstrable defects from style signals, preserve my fonts, colors, component library, density
+> and platform conventions, and tell me what you deliberately left unchanged.
+
+For a scoped fix instead:
+
+> Use ui-wise-desloper to polish this screen. Keep my palette, fonts, library and density. Fix
+> real defects first, make only the changes I authorized, and verify what you actually rendered.
+
+See `docs/installation.md` for agent-specific directories and notes.
+
 ## What it is not
 
 - Not a theme, template, component library, rebranding system or design trend.
